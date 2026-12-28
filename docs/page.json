@@ -1,0 +1,116 @@
+{
+  "schema": "adapt-ai-systems.recipe-page.v1",
+  "repo": "adapt-ai-systems/inkling-2-mini-exlr8-tessera",
+  "model_name": "Inkling 2 Mini",
+  "lab": "Thinking Machines",
+  "track": "official-tuned",
+  "subtitle": "Inkling-2-Mini EXLR8 bit225 on 1x NVIDIA RTX 5090 (32 GB) with Tessera, adaptive DFlash and 1M FP8 KV context.",
+  "base_model": "kindlingai/inkling-2-mini-exlr8-bit225",
+  "recipes": [
+    {
+      "id": "inkling-2-mini-exlr8-tessera--rtx-5090-1x",
+      "repo": "adapt-ai-systems/inkling-2-mini-exlr8-tessera",
+      "folder": "rtx-5090-1x",
+      "model_name": "Inkling 2 Mini",
+      "variant_label": "bit225",
+      "title": "Inkling 2 Mini bit225",
+      "lab": "Thinking Machines",
+      "track": "official-tuned",
+      "engine": "Tessera",
+      "hardware": "1x RTX 5090",
+      "hardware_group": "rtx-5090",
+      "nodes": 1,
+      "summary": "EXLR8 bit225 on 1x RTX 5090 (32 GB), MXFP8 weights, 1.05M FP8 KV pool, 1M context, 4 slots, adaptive DFlash.",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "updated_at": "2026-12-09",
+      "min_tesserax": "0.6.6",
+      "tested_engine": "tesserax 0.6.6",
+      "hf_pin": "kindlingai/inkling-2-mini-exlr8-bit225@13a7cf934dfa21be1c3bc897c76a3bc967bee98f",
+      "hf_url": "https://huggingface.co/kindlingai/inkling-2-mini-exlr8-bit225",
+      "github_url": "https://github.com/adapt-ai-systems/inkling-2-mini-exlr8-tessera/tree/main/rtx-5090-1x",
+      "repo_url": "https://github.com/adapt-ai-systems/inkling-2-mini-exlr8-tessera",
+      "run_branch": "run/rtx-5090-1x",
+      "run_sha": "681a0e7639a12ef117eee3549fa4734bd30c5bad",
+      "run_cmd": "tesserax --recipe git+https://github.com/adapt-ai-systems/inkling-2-mini-exlr8-tessera#681a0e7639a12ef117eee3549fa4734bd30c5bad serve",
+      "kpis": {
+        "decode_1x_tok_s": 363.8,
+        "decode_1x_kind": "code",
+        "decode_multi_tok_s": 554.4,
+        "decode_multi_sessions": 4,
+        "prefill_tok_s": 16003.0,
+        "prefill_ctx": "32K",
+        "max_context_tokens": 1048576,
+        "peak_memory_gib": 29.34,
+        "total_memory_gib": 31.84,
+        "min_free_gib": 86.22
+      },
+      "details": {
+        "decode_breakdown": {
+          "code": 363.8,
+          "prose": 167.7,
+          "structured": 368.8,
+          "json": 186.32
+        },
+        "concurrency": [
+          {
+            "sessions": 1,
+            "tok_s": 368.8
+          },
+          {
+            "sessions": 2,
+            "tok_s": 539.5
+          },
+          {
+            "sessions": 4,
+            "tok_s": 554.4
+          }
+        ],
+        "prefill": [
+          {
+            "context_tokens": 1024,
+            "tok_s": 15098.0
+          },
+          {
+            "context_tokens": 2048,
+            "tok_s": 17687.0
+          },
+          {
+            "context_tokens": 4096,
+            "tok_s": 18557.0
+          },
+          {
+            "context_tokens": 8192,
+            "tok_s": 17785.0
+          },
+          {
+            "context_tokens": 16384,
+            "tok_s": 16990.0
+          },
+          {
+            "context_tokens": 32768,
+            "tok_s": 16003.0
+          },
+          {
+            "context_tokens": 65536,
+            "tok_s": 13674.0
+          },
+          {
+            "context_tokens": 131072,
+            "tok_s": 12206.0
+          }
+        ],
+        "kv_pool_tokens": 1048576,
+        "kv_dtype": "fp8",
+        "slots": 4,
+        "needle_128k_pass": true,
+        "quality_v2_pct": 95.5,
+        "tool_eval_score": 85,
+        "realmark": null,
+        "businessmark": null
+      }
+    }
+  ]
+}
