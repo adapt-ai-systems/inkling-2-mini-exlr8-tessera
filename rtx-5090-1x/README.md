@@ -22,7 +22,7 @@ tesserax --recipe ./rtx-5090-1x serve
 - **Manifest:** `bit225`
 - **Context / Slots:** 1M max context, 4 slots
 - **KV Cache:** 1,048,576 tokens (FP8)
-- **Peak Memory:** 29.34 GiB peak / 31.84 GiB total (86.22 GiB min free)
+- **Peak Memory:** 29.34 GiB peak / 31.84 GiB total (2.02 GiB min free GPU VRAM)
 
 ## Measured Results
 

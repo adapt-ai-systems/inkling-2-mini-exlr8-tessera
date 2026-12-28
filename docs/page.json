@@ -45,7 +45,7 @@
         "max_context_tokens": 1048576,
         "peak_memory_gib": 29.34,
         "total_memory_gib": 31.84,
-        "min_free_gib": 86.22
+        "min_free_gib": 2.02
       },
       "details": {
         "decode_breakdown": {
